@@ -1,6 +1,7 @@
 # Contributor Licence Agreement
 
 **Project:** OpenSubs
+
 **Maintainer:** the Maintainer, sole copyright holder of the
 existing work.
 
