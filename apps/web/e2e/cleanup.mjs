@@ -565,42 +565,42 @@ test("a cue that is already a sentence is passed through untouched", () => {
 // crammedRepeat scored 0.58 against its 0.60 threshold because ときに and
 // 時に write the same word two ways.
 
-test("the reported line loses its echo", () => {
+test("The reported line loses its echo", () => {
   assert.equal(
     trimInlineEcho("どうでしたかすみませんはいろいろなときによく使いますどうでしたか?"),
     "どうでしたかすみませんはいろいろなときによく使います",
   );
 });
 
-test("an English echo goes too", () => {
+test("An English echo goes too", () => {
   assert.equal(
     trimInlineEcho("I'll see you next time, everyone. I'll see you next time"),
     "I'll see you next time, everyone.",
   );
 });
 
-test("only the tail is cut, never the first occurrence", () => {
+test("Only the tail is cut, never the first occurrence", () => {
   assert.equal(trimInlineEcho("thank you very much thank you very much"), "thank you very much");
 });
 
 // The guards. Each is something a person actually says, and cutting any
 // of them would be a worse fault than the one being fixed.
-test("a short repeat is left alone", () => {
+test("A short repeat is left alone", () => {
   assert.equal(trimInlineEcho("はいはい"), "はいはい");
 });
-test("a short English repeat is left alone", () => {
+test("A short English repeat is left alone", () => {
   assert.equal(trimInlineEcho("that that is a problem"), "that that is a problem");
 });
-test("an ordinary line is untouched", () => {
+test("An ordinary line is untouched", () => {
   assert.equal(trimInlineEcho("すみません注文いいですか"), "すみません注文いいですか");
 });
-test("a line with no repeat is untouched", () => {
+test("A line with no repeat is untouched", () => {
   assert.equal(
     trimInlineEcho("The quick brown fox jumps over the lazy dog"),
     "The quick brown fox jumps over the lazy dog",
   );
 });
-test("an empty line survives", () => {
+test("An empty line survives", () => {
   assert.equal(trimInlineEcho(""), "");
 });
 

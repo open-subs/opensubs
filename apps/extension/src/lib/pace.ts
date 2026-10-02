@@ -153,7 +153,7 @@ export function liveLine(
  * Base is the better recogniser and the slower one. On an Intel integrated
  * GPU it does not keep up: the subtitles fell thirty to seventy seconds
  * behind the picture and stayed there, which is no use to someone watching
- *. Tiny reads the same window in about a third of the time.
+ * Tiny reads the same window in about a third of the time.
  *
  * Multilingual Tiny, not the English-only one: "Automatic" cannot know what
  * language is coming, and handing an English-only model a French video would

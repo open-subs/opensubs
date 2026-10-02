@@ -264,7 +264,7 @@ function fingerprint(el: HTMLMediaElement): string {
 /**
  * Record whatever is playing, for as long as the session runs.
  *
- * Starting on an ad was the third case in the largest playing video
+ * Starting on an ad was the third case reported: the largest playing video
  * at Start was a fifteen-second pre-roll, and when it ended the extension
  * went on saying "Listening" over a film it was not reading. So when the
  * video being read ends or is replaced, this looks for what is playing now

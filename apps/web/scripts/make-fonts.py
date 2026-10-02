@@ -213,9 +213,9 @@ CJK_REQUIRED = [
     ("JIS X 0208 level 1", JIS_LEVEL1, ""),
     ("Big5 common", BIG5_COMMON, "姅杗歜穋觼詨跦鑤"),
     ("GB2312 level 1", GB2312_LEVEL1, ""),
-    # Every character that burned in empty in the the reported issue reporter's own
+    # Every character that burned in empty in the reported
     # Japanese, Traditional and Simplified subtitle files.
-    ("the reported issue subtitles", {ord(c) for c in "麺択拡釈虜労懐峠枠閘瞞掙撿繳矚犧綻濺凈詭癥絹"}, ""),
+    ("reported subtitles", {ord(c) for c in "麺択拡釈虜労懐峠枠閘瞞掙撿繳矚犧綻濺凈詭癥絹"}, ""),
 ]
 
 

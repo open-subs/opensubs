@@ -70,7 +70,7 @@ export type Command =
   | { kind: "clear"; tabId?: number }
   /**
    * Write the .srt, from wherever the download will survive being started
-   *. Answered `{ok:false}` where the background cannot make an
+   * Answered `{ok:false}` where the background cannot make an
    * object URL, and then the popup does it itself.
    */
   | { kind: "save"; tabId?: number };
@@ -108,8 +108,7 @@ export type FromPage =
   /**
    * The page itself is going: navigated away, or closed. The subtitles kept
    * after Stop belong to the page they were made from, so they go with it
-   *.
-   */
+   * */
   | { kind: "gone" };
 
 /**

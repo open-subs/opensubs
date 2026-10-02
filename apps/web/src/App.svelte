@@ -338,7 +338,7 @@
    * CPU switch as well as the machine, and never over a model the user picked
    * for themselves.
    */
-  // the reported issue. Small on WebGPU, Base without it.
+  // Small on WebGPU, Base without it.
   //
   // Small is plainly the better recogniser on Chinese: on the reported
   // clip it fixed 抵押区 -> 低压区 and 广网 -> 往往, and 27 differences
@@ -354,7 +354,7 @@
   // So the machines that can afford Small get it, and the ones that
   // cannot are not asked to.
   //
-  // the reported issue refined "can afford". On an Intel Iris Xe, WebGPU is present and
+  // What "can afford" means, refined. On an Intel Iris Xe, WebGPU is present and
   // Small was the slowest thing the machine could be asked to do: 517 s for a
   // 114 s clip, against 250 s for Base on the same GPU and 186 s for Base on
   // the CPU. An integrated Intel GPU now gets Base; discrete cards and Apple
@@ -1406,12 +1406,12 @@
       // same Rust the CLI runs.
       const { transcript, audio, audioOffset } = result;
 
-      // the reported issue. A clip with nobody speaking in it comes back with a full
+      // A clip with nobody speaking in it comes back with a full
       // set of confident subtitles, because the decoder always writes
       // something. Saying so is the whole fix -- an empty subtitle list
       // with no explanation reads as a failure of the app, and a page of
       // invented English over a cooking video reads as a working one.
-      // the reported issue. Nobody spoke, so there is nothing to transcribe, and
+      // Nobody spoke, so there is nothing to transcribe, and
       // Whisper would have written a confident page of English anyway.
       //
       // An offer rather than a refusal: singing is not speech to the
@@ -1921,7 +1921,7 @@
             ? t("Whisper runs here, on your machine, on the GPU. The audio is never uploaded; only the model is downloaded, once.")
             : t("Whisper runs here, on your machine. The audio is never uploaded; only the model is downloaded, once.")}
           {#if asr?.integrated}
-            <!-- the reported issue measured this hardware: say what it is and what it costs,
+            <!-- This hardware was measured: say what it is and what it costs,
                  rather than only quietly choosing the smaller model. -->
             {t(
               "This machine has built-in graphics ({gpu}), which are slow for this work: on one of them a two-minute video took about four minutes with Base and about nine with Small. Base is chosen here for that reason. For anything faster, use your own API key above, which runs a bigger model elsewhere.",
@@ -2069,7 +2069,7 @@
 
 {#snippet noSpeechNotice()}
   <!--
-    the reported issue. The detector found no voice in the clip. Whisper would have
+    The detector found no voice in the clip. Whisper would have
     written a page of confident English over it, which is the fault this
     replaces -- but singing is not speech to the detector either, so this
     asks rather than refuses.

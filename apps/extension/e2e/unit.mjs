@@ -28,7 +28,7 @@ ok(
 // --- stitch --------------------------------------------------------------
 
 {
-  // The the reported issue/52 shape, at a window seam: window N ends mid-sentence and
+  // That shape, at a window seam: window N ends mid-sentence and
   // window N+1 says the whole thing.
   const kept = [
     { start: 10, end: 12, text: "First we should mention that the" },
@@ -285,7 +285,7 @@ const { toWire, fromWire, blobToWire } = await import("../src/lib/protocol.ts");
   ok("unless it is already the one in use", !/Tiny model/.test(behindNote(3, "onnx-community/whisper-tiny")));
 }
 
-// --- whose frame is it ----------------------------------
+// --- whose frame is it (retest) ----------------------------------
 {
   const { siteOf, MIN_WINDOW_MS } = await import("../src/lib/capture.ts");
   ok("Dailymotion's player frame is Dailymotion's own site", siteOf("geo.dailymotion.com") === siteOf("www.dailymotion.com"));

@@ -3,7 +3,7 @@
  *
  * Its own module, like ./refill and ./remote, so the count can be tested
  * without the engine: a count that disagrees with the pipeline is invisible
- * until someone watches a bar sit at 100%, which is how the reported issue found it.
+ * until someone watches a bar sit at 100%, which is how it was found.
  */
 
 import { TARGET_SAMPLE_RATE } from "./remote.ts";

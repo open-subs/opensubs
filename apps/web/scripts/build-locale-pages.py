@@ -73,7 +73,7 @@ PAGES = {
     # on. They differ here, and only here: the page is served at /privacy,
     # with nginx's `try_files $uri $uri.html` finding privacy.html, so that
     # every page in the site has one extensionless address and not two
-    #. The old `/privacy.html` 301s to it.
+    # The old `/privacy.html` 301s to it.
     "privacy.html": ("privacy", "2026-08-29", "yearly", "0.3"),
 }
 
@@ -181,7 +181,7 @@ def localise_link(href, locale):
     if ASSET_HREF.search(path.split("?")[0]):
         # ...except a page that happens to end in .html rather than being an
         # asset. None ships that way today -- /privacy stopped being one in
-        # the reported issue -- but a link written by hand still can.
+        # -- but a link written by hand still can.
         if not path.endswith(".html"):
             return href
     if path == "/":
@@ -351,7 +351,7 @@ def translate_page(raw, page, locale, catalogue, stats):
 # Pages that exist in one language and not in English, so the English
 # footer this generator translates cannot know about them. Without this the
 # Portuguese guide has nothing pointing at it from any Portuguese page --
-# which is the condition the reported issue was filed about, reintroduced one language
+# which is the condition that was reported, reintroduced one language
 # further in.
 LOCALE_ONLY = {
     "pt": [("/pt/blog/how-to-add-captions-to-a-video", "Guia")],

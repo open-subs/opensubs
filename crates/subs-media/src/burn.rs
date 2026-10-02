@@ -307,7 +307,7 @@ mod tests {
     use crate::{ColorMeta, MediaInfo, Rational};
     use std::path::PathBuf;
 
-    /// the path the burn wrote on Windows, and what ffmpeg must be
+    /// The path the burn wrote on Windows, and what ffmpeg must be
     /// handed for it. Checked against a real ffmpeg in
     /// subs-pipeline/tests/burn_e2e.rs.
     #[test]

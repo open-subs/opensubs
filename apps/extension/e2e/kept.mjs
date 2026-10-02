@@ -140,7 +140,7 @@ try {
   const made = await state();
   ok("the lines made during a capture are counted", made.count === 3, `count ${made.count}`);
 
-  // Half of the reported issue is what the popup says while the first window records:
+  // Half of the report is what the popup says while the first window records:
   // "Listening" alone reads as idle, and on a second Start that is the whole
   // of what the user sees for as long as the first pass lasts.
   const beganWith = firstNote ?? "";
@@ -167,7 +167,7 @@ try {
   ok("in one timeline, in order", /Gold Rush[\s\S]*gold mining customers/.test(both.srt));
 
   // --- two readings of one seam, in the installed package -------
-  // the tester's own lines, from Firefox 156 on YouTube: the end of one window and
+  // Lines from a real run, Firefox 156 on YouTube: the end of one window and
   // the start of the next are the same words, and the file had them twice.
   // Handed over the way the engine hands them over, so this is the shipped
   // background doing the stitching, not the module in isolation.

@@ -1,7 +1,7 @@
 /**
  * What kind of GPU this is, as far as choosing a speech model goes.
  *
- * the reported issue, measured on an i7-1360P with Intel Iris Xe (WebGPU reports
+ * Measured on an i7-1360P with Intel Iris Xe (WebGPU reports
  * vendor "intel", architecture "gen-12lp"), transcribing a 114-second clip:
  *
  *   WebGPU + Base   250 s
@@ -100,8 +100,8 @@ export function isFirefox(userAgent: string): boolean {
 /**
  * Whether to start on the CPU although WebGPU is there.
  *
- * Firefox, with an adapter that says nothing. the reported issue, measured on the
- * Iris Xe laptop behind the reported issue, Firefox 154, a 114-second clip:
+ * Firefox, with an adapter that says nothing. Measured on the same
+ * Iris Xe laptop, Firefox 154, a 114-second clip:
  *
  *   WebGPU + Small   15% after ten minutes, "about 55 min left"
  *   CPU    + Base    62-83 s, first download included

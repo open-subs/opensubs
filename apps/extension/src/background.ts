@@ -358,7 +358,7 @@ api.runtime.onMessage.addListener(
           }
           // A window from a take the page has moved past is stale (an ad's,
           // see "switched"). One from a *later* take means the page counted
-          // ahead of this session -- which cost the reported issue every window of a
+          // ahead of this session -- which cost the reported case every window of a
           // second Start -- so follow the page rather than drop its audio.
           if (session.tabId === tabId && message.take > session.take) session.take = message.take;
           if (session.tabId === tabId && message.take === session.take) {

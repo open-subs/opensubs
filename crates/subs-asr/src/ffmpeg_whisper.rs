@@ -286,7 +286,7 @@ pub fn synthesize_words(text: &str, start_ms: f64, end_ms: f64) -> Vec<Word> {
 mod tests {
     use super::*;
 
-    /// the model and output paths from the report, as ffmpeg must
+    /// The model and output paths from the report, as ffmpeg must
     /// be handed them. Unescaped, this was "No option name near
     /// 'Userstester.cacheopensubs-models...'" on every Windows machine.
     #[test]

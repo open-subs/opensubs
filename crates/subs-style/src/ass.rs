@@ -127,7 +127,7 @@ fn line_room(style: &StyleTemplate, play_res: (u32, u32), px: f64, scale: f64) -
 
 /// Mark where a line of Chinese or Japanese has to break to fit the frame.
 ///
-/// the reported issue. A vertical 360x640 video burned a 28-character Chinese cue on a
+/// A vertical 360x640 video burned a 28-character Chinese cue on a
 /// single line about twice the width of the frame, and the characters past
 /// either edge were simply gone. English of the same length wrapped onto
 /// four lines, because it has spaces for libass to break at.
@@ -1687,7 +1687,7 @@ mod tests {
 
     #[test]
     fn an_opaque_box_is_coloured_and_sized_where_libass_reads_them() {
-        // the reported issue. For BorderStyle=3 libass paints the box in OutlineColour
+        // For BorderStyle=3 libass paints the box in OutlineColour
         // and pads it by Outline; BackColour is only the shadow. Copying the
         // template's fields straight across left Outline=0, and libass draws
         // no box at all for that.
@@ -1995,7 +1995,7 @@ mod tests {
 
     // --- Chinese and Japanese fitted to the frame ------------------
     //
-    // the tester's reproduction: a 360x640 video and one 28-character Chinese cue.
+    // The reproduction: a 360x640 video and one 28-character Chinese cue.
     // Burned, it was a single line twice the frame's width with the ends cut
     // off, while English of the same length wrapped onto four lines.
 

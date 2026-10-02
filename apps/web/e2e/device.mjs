@@ -67,7 +67,7 @@ ok("Chrome, Edge and Safari are not", !isFirefox(UA.chromeWin) && !isFirefox(UA.
 
 ok("the reporter's Firefox starts on the CPU", startsOnCpu({ info: firefoxInfo, userAgent: UA.firefoxWin }));
 ok("so does Firefox with no info object at all", startsOnCpu({ info: undefined, userAgent: UA.firefoxWin }));
-ok("Chrome on the same machine does not -- it names the GPU, and the reported issue already handles it",
+ok("Chrome on the same machine does not -- it names the GPU, which is already handled",
   !startsOnCpu({ info: { vendor: "intel", architecture: "gen-12lp" }, userAgent: UA.chromeWin }));
 ok("Chrome with an anonymous adapter is left alone -- not measured",
   !startsOnCpu({ info: firefoxInfo, userAgent: UA.chromeWin }));

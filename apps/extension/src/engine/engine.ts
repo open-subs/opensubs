@@ -118,7 +118,7 @@ export function createEngine(emit: Emit): Engine {
    * read replaced the one waiting, and its audio was lost. On a machine that
    * only just keeps up, that cost whole stretches of speech: on an Iris Xe
    * laptop the same video kept up on one run and dropped two or five windows
-   * on the next, because the time a window takes varies
+   * on the next (reopened), because the time a window takes varies
    * and one slow window was enough to lose the next.
    *
    * So windows wait instead, up to fifteen minutes of audio (see pace.ts):
@@ -175,7 +175,7 @@ export function createEngine(emit: Emit): Engine {
    * call, because for a file it usually is. Here the pipeline is cached after
    * the first window and the "load" is instant -- but the words still flashed
    * up every twenty seconds, and read as the model being fetched again each
-   * time. That was the first thing the reported issue's report blamed, reasonably, from
+   * time. That was the first thing the report blamed, reasonably, from
    * what the screen said.
    */
   let loaded: string | null = null;

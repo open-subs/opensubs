@@ -52,7 +52,7 @@ pub(crate) fn windows_dirs() -> Vec<PathBuf> {
 /// ffmpeg-<version>-full_build\bin` and adds that to the user's `PATH` in
 /// the registry. An app that had already started -- the one that pressed the
 /// install button -- has neither, and reported that it still could not burn
-///. Both are searched now.
+/// (retested). Both are searched now.
 fn winget_package_bins() -> Vec<PathBuf> {
     let Some(local) = std::env::var_os("LOCALAPPDATA") else {
         return Vec::new();
@@ -230,7 +230,7 @@ mod tests {
         }
     }
 
-    /// the reported issue, retested: on an account without administrator rights winget
+    /// Retested: on an account without administrator rights winget
     /// makes no Links shortcut. It unpacks the package and puts that bin
     /// directory on the user's PATH in the registry, which the already
     /// running app does not have.
