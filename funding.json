@@ -1,0 +1,52 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "organisation",
+    "role": "owner",
+    "name": "Elevated Spaces Pte. Ltd.",
+    "email": "hello@opensubs.app",
+    "description": "Singapore company that builds and maintains OpenSubs, an open-source (AGPL-3.0) subtitle tool that runs speech recognition, translation and burn-in on the user's own device.",
+    "webpageUrl": {
+      "url": "https://github.com/open-subs"
+    }
+  },
+  "projects": [
+    {
+      "guid": "opensubs",
+      "name": "OpenSubs",
+      "description": "Subtitle any video without uploading it. Whisper speech recognition, translation, styling and burn-in run locally: in the browser (WebGPU/WASM), as a desktop app, as a browser extension and from the command line. Nothing leaves the user's device.",
+      "webpageUrl": {
+        "url": "https://github.com/open-subs/opensubs"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/open-subs/opensubs"
+      },
+      "licenses": ["spdx:AGPL-3.0"],
+      "tags": ["subtitles", "speech-recognition", "whisper", "translation", "accessibility", "privacy", "webgpu", "wasm", "rust", "video"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "address": "",
+        "description": "Bank transfer to Elevated Spaces Pte. Ltd. (Singapore). Account details on request at hello@opensubs.app."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "maintenance",
+        "status": "active",
+        "name": "OpenSubs maintenance and development",
+        "description": "One year of maintenance: keeping the speech and translation models current, fixing platform breakages across web, desktop and extension, more languages, and accessibility work.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": ["bank"]
+      }
+    ],
+    "history": []
+  }
+}
